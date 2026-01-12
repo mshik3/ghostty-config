@@ -1,0 +1,40 @@
+# Theme - auto-switches with system appearance
+theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# Font
+font-family = JetBrainsMono Nerd Font
+font-size = 15
+font-thicken = true
+
+# Shell integration
+shell-integration = detect
+shell-integration-features = cursor,sudo,title,ssh-env,ssh-terminfo
+
+# Window
+macos-titlebar-style = hidden
+background-opacity = 0.85
+background-blur = 20
+window-padding-x = 10
+window-padding-y = 10
+window-padding-balance = true
+mouse-hide-while-typing = true
+
+# Option as Alt for proper terminal keybinds
+macos-option-as-alt = true
+
+# Quake terminal (ctrl+`)
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-animation-duration = 0.1
+quick-terminal-autohide = true
+
+# Vim-style split navigation
+keybind = ctrl+shift+h=goto_split:left
+keybind = ctrl+shift+j=goto_split:bottom
+keybind = ctrl+shift+k=goto_split:top
+keybind = ctrl+shift+l=goto_split:right
+
+# Misc
+confirm-close-surface = false
+scrollback-limit = 10000
+window-save-state = default
